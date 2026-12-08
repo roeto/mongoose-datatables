@@ -62,6 +62,7 @@ app.post('/table', (req, res) {
 * `options.search` (Object) - Search.
 * `options.populate` (Object) - Specifies models to populate.
 * `options.formatter` (String|Function) - Specifies formatter to use after the query.
+* `options.countHint` (String|Object) - Index name or key pattern to hint on the total count query only.
 
 
 ### Formaters
